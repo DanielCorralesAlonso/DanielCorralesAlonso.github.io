@@ -6,7 +6,6 @@
   description: This work presents an approach for designing incentives based on modelling the uncertainty of information
   image: images/incentives.png
   paper: https://ieeexplore.ieee.org/abstract/document/11058786
-  github: https://github.com/DanielCorralesAlonso/optimized_crc_incentives_ara
 - title: Decision Support Model for CRC Screening
   description: This work provides a decision analysis-based approach to personalized CRC screening, supporting decisions concerning whether and which screening method to consider and/or whether a colonoscopy should be administered.
   image: images/id_24_01_page-0001 (1).jpg
